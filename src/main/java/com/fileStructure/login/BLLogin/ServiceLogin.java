@@ -2,22 +2,21 @@ package com.fileStructure.login.BLLogin;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.fileStructure.login.DLLogin.Usrname;
+import com.fileStructure.login.DLLogin.RepoUsrname;
 
 
 @Service
-public class Login {
+public class ServiceLogin {
 	
 	@Autowired
-	Usrname name;
+	RepoUsrname name;
 	
 	public boolean getUsername(String username, String password) {
 		if(username == "admin" && password == "pass" 
-				&& name.Username(username) == "admin") {
+				&& name.Username(username) == "admin") 
 			return true;
-		} else {
+		 else 
 			return false;
-		}
 	}
 
 }
